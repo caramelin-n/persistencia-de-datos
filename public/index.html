@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alumnos - Persistencia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Registro de alumnos</h1>
+    <p class="notice">Carga nombre, edad y nota. Los datos se ordenan por nota y luego por nombre.</p>
+    <form id="alumnoForm">
+      <div class="row"><label for="nombre">Nombre:</label><input id="nombre" required minlength="1" /></div>
+      <div class="row"><label for="edad">Edad:</label><input id="edad" type="number" required min="1" /></div>
+      <div class="row"><label for="nota">Nota:</label><input id="nota" type="number" required min="0" max="100" step="0.1" /></div>
+      <button type="submit">Agregar alumno</button>
+    </form>
+
+    <div id="status" class="status"></div>
+
+    <section>
+      <h2>Alumnos registrados</h2>
+      <table id="tabla" aria-label="Alumnos">
+        <thead><tr><th>Nombre</th><th>Edad</th><th>Nota</th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
